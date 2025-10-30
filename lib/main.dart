@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/home_page.dart';
+import 'screens/login_page.dart';
 import 'theme/app_theme.dart';
 
 void main() {
@@ -27,11 +27,11 @@ class _MyAppState extends State<MyApp> {
       toggleTheme: _toggleTheme,
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        title: 'Flutter Themes',
+        title: 'Flutter Theme App',
         theme: AppTheme.lightTheme,
         darkTheme: AppTheme.darkTheme,
         themeMode: _isDarkMode ? ThemeMode.dark : ThemeMode.light,
-        home: const HomePage(),
+        home: const LoginPage(), // 👈 inicia en login con tema global
       ),
     );
   }

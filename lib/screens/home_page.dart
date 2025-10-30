@@ -7,7 +7,7 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = MyThemeController.of(context);
+    final controller = MyThemeController.of(context); // 👈 Aquí obtenemos el controlador
     final bool isDark = controller?.isDarkMode ?? false;
 
     return Scaffold(
@@ -15,6 +15,7 @@ class HomePage extends StatelessWidget {
         title: const Text('Flutter Themes'),
         centerTitle: true,
         actions: [
+          // 👇 Este Switch usa el controlador para alternar el tema global
           Switch(
             value: isDark,
             onChanged: (value) => controller?.toggleTheme(value),
